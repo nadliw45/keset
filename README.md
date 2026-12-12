@@ -8,7 +8,7 @@ Buka `index.html` langsung di browser. Situs statis satu halaman, tanpa dependen
 
 ## GitHub Pages
 
-Situs dipublish dari root repositori. Workflow `.github/workflows/pages.yml` deploy otomatis ke GitHub Pages setiap kali ada push ke `main`.
+Situs disiapkan dari root repositori. Sebelum publikasi pertama, aktifkan GitHub Pages dengan sumber **GitHub Actions** di Settings → Pages. Setelah itu workflow `.github/workflows/pages.yml` akan deploy otomatis saat push ke `main`.
 
 ## Catatan
 
